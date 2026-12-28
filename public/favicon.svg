@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="IQ">
+  <rect width="64" height="64" rx="14" fill="#151611"/>
+  <text x="9" y="45" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F2EEE4" letter-spacing="-2">IQ</text>
+  <rect x="45" y="11" width="9" height="9" fill="#FF6B3B"/>
+</svg>

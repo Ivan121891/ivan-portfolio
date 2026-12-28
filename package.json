@@ -1,0 +1,15 @@
+{
+  "name": "ivan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio of Ivan Raph C. Quezon — full-stack web developer. Static site generator with zero runtime dependencies, deployed on Vercel.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
